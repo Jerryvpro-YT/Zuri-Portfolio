@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio • Zin Lae Yi</title>
+  <!-- stylesheets & fonts -->
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    /* quick style addition to make smooth scroll behaviour obvious */
+    html {
+      scroll-behavior: smooth;
+    }
+    nav .nvd2 a {
+      cursor: pointer;
+    }
+    /* basic fallback for images (if missing) */
+    .tool-item img {
+      width: 32px;
+      height: 32px;
+      object-fit: contain;
+    }
+  </style>
+</head>
+<body>
+  <!-- navigation with anchor links pointing to section ids -->
+  <nav>
+    <div class="nvd1">Portfolio</div>
+    <div class="nvd2">
+      <a href="#home">Home</a>
+      <a href="#about">About me</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- added id="home" to hero section -->
+  <section id="home" class="hero">
+    <h1 class="sliding-headline">
+      Hello, I'm
+      <div class="text-window">
+        <div class="text-stack">
+          <span class="stack-item">Zin Lae Yi</span>
+          <span class="stack-item">a junior UI/UX designer</span>
+        </div>
+      </div>
+    </h1>
+
+    <p id="typing-text"></p>
+
+    <div class="hobtnhd">
+      <button>View my works</button>
+      <button>Get in touch</button>
+    </div>
+  </section>
+
+  <!-- about section id -->
+  <section id="about" class="aboutme">
+    <h1>ABOUT ME</h1>
+    <div class="abtmedtl">
+      <div class="textbox" id="textbox">
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- skills section id -->
+  <section id="skills" class="skill">
+    <h1>SKILLS & TOOLS</h1>
+    <h2 class="subtitle">
+      A combination of design skills and tools supporting my workflow.
+    </h2>
+
+    <div class="skntlhd">
+      <div class="skill-card card1">
+        <div class="category-header">
+          <span class="icon ic1"></span>
+          <div>
+            <h3>Design Tools</h3>
+            <p>Industry-standard design software</p>
+          </div>
+        </div>
+        <div class="icon-row">
+          <div class="tool-item">
+            <img src="/src/figma.png" alt="Figma" />
+            <span class="tooltip">Figma</span>
+          </div>
+          <div class="tool-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M129.5 464L179.5 304L558.9 304L508.9 464L129.5 464zM320.2 512L509 512C530 512 548.6 498.4 554.8 478.3L604.8 318.3C614.5 287.4 591.4 256 559 256L179.6 256C158.6 256 140 269.6 133.8 289.7L112.2 358.4L112.2 160C112.2 151.2 119.4 144 128.2 144L266.9 144C270.4 144 273.7 145.1 276.5 147.2L314.9 176C328.7 186.4 345.6 192 362.9 192L480.2 192C489 192 496.2 199.2 496.2 208L544.2 208C544.2 172.7 515.5 144 480.2 144L362.9 144C356 144 349.2 141.8 343.7 137.6L305.3 108.8C294.2 100.5 280.8 96 266.9 96L128.2 96C92.9 96 64.2 124.7 64.2 160L64.2 448C64.2 483.3 92.9 512 128.2 512L320.2 512z"/></svg>
+            <span class="tooltip">FigmaSlide</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-card card2">
+        <div class="category-header">
+          <span class="icon ic2"></span>
+          <div>
+            <h3>Soft Skills</h3>
+            <p>Interpersonal and collaboration skills</p>
+          </div>
+        </div>
+        <div class="icon-row">
+          <div class="tool-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M424.5 355.1C449 329.2 464 294.4 464 256C464 176.5 399.5 112 320 112C240.5 112 176 176.5 176 256C176 294.4 191 329.2 215.5 355.1C236.8 377.5 260.4 409.1 268.8 448L371.2 448C379.6 409 403.2 377.5 424.5 355.1zM459.3 388.1C435.7 413 416 443.4 416 477.7L416 496C416 540.2 380.2 576 336 576L304 576C259.8 576 224 540.2 224 496L224 477.7C224 443.4 204.3 413 180.7 388.1C148 353.7 128 307.2 128 256C128 150 214 64 320 64C426 64 512 150 512 256C512 307.2 492 353.7 459.3 388.1zM272 248C272 261.3 261.3 272 248 272C234.7 272 224 261.3 224 248C224 199.4 263.4 160 312 160C325.3 160 336 170.7 336 184C336 197.3 325.3 208 312 208C289.9 208 272 225.9 272 248z"/></svg>
+            <span class="tooltip">Creative</span>
+          </div>
+          <div class="tool-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M598.1 139.4C608.8 131.6 611.2 116.6 603.4 105.9C595.6 95.2 580.6 92.8 569.9 100.6L495.4 154.8L485.5 148.2C465.8 135 442.6 128 418.9 128L359.7 128L359.3 128L215.7 128C189 128 163.2 136.9 142.3 153.1L70.1 100.6C59.4 92.8 44.4 95.2 36.6 105.9C28.8 116.6 31.2 131.6 41.9 139.4L129.9 203.4C139.5 210.3 152.6 209.3 161 201L164.9 197.1C178.4 183.6 196.7 176 215.8 176L262.1 176L170.4 267.7C154.8 283.3 154.8 308.6 170.4 324.3L171.2 325.1C218 372 294 372 340.9 325.1L368 298L465.8 395.8C481.4 411.4 481.4 436.7 465.8 452.4L456 462.2L425 431.2C415.6 421.8 400.4 421.8 391.1 431.2C381.8 440.6 381.7 455.8 391.1 465.1L419.1 493.1C401.6 503.5 381.9 509.8 361.5 511.6L313 463C303.6 453.6 288.4 453.6 279.1 463C269.8 472.4 269.7 487.6 279.1 496.9L294.1 511.9L290.3 511.9C254.2 511.9 219.6 497.6 194.1 472.1L65 343C55.6 333.6 40.4 333.6 31.1 343C21.8 352.4 21.7 367.6 31.1 376.9L160.2 506.1C194.7 540.6 241.5 560 290.3 560L342.1 560L343.1 561L344.1 560L349.8 560C398.6 560 445.4 540.6 479.9 506.1L499.8 486.2C501 485 502.1 483.9 503.2 482.7C503.9 482.2 504.5 481.6 505.1 481L609 377C618.4 367.6 618.4 352.4 609 343.1C599.6 333.8 584.4 333.7 575.1 343.1L521.3 396.9C517.1 384.1 510 372 499.8 361.8L385 247C375.6 237.6 360.4 237.6 351.1 247L307 291.1C280.5 317.6 238.5 319.1 210.3 295.7L309 197C322.4 183.6 340.6 176 359.6 175.9L368.1 175.9L368.3 175.9L419.1 175.9C433.3 175.9 447.2 180.1 459 188L482.7 204C491.1 209.6 502 209.3 510.1 203.4L598.1 139.4z"/></svg>
+            <span class="tooltip">Teamwork</span>
+          </div>
+          <div class="tool-item">
+            <img src="/src/brain.png" alt="problem solving"><span class="tooltip">Problem Solving</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-card card3">
+        <div class="category-header">
+          <span class="icon ic3"></span>
+          <div>
+            <h3>UX Skills</h3>
+            <p>User experience design competencies</p>
+          </div>
+        </div>
+        <div class="icon-row">
+          <div class="tool-item">
+            <img src="/src/wireframe.png" alt="wireframe"><span class="tooltip">Wireframe</span>
+          </div>
+          <div class="tool-item"><img src="/src/search.png" alt="research"><span class="tooltip">Research</span></div>
+          <div class="tool-item"><img src="/src/sql.png" alt="sql"><span class="tooltip">MySQL</span></div>
+        </div>
+      </div>
+
+      <div class="skill-card card4">
+        <div class="category-header">
+          <span class="icon ic4"></span>
+          <div>
+            <h3>Technical Knowledge</h3>
+            <p>Web development fundamentals</p>
+          </div>
+        </div>
+        <div class="icon-row">
+          <div class="tool-item">
+            <img src="https://cdn.worldvectorlogo.com/logos/html-1.svg" alt="HTML" />
+            <span class="tooltip">HTML</span>
+          </div>
+          <div class="tool-item">
+            <img src="https://cdn.worldvectorlogo.com/logos/css-3.svg" alt="CSS" />
+            <span class="tooltip">CSS</span>
+          </div>
+          <div class="tool-item">
+            <img src="/src/javascript.png" alt="JS" />
+            <span class="tooltip">JavaScript</span>
+          </div>
+          <div class="tool-item">
+            <img src="/src/php.png" alt="PHP" />
+            <span class="tooltip">PHP</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- projects section already has id="projects" -->
+  <section id="projects" class="project-container">
+    <div class="project-card dark-blue">
+      <div class="main-visual mv1"></div>
+      <div class="card-content">
+        <div class="cardimg cd1"></div>  
+        <h3 class="project-title">Default Phone Alarm</h3>
+        <p class="project-desc">
+          Users struggle to quickly set alarms and often miss settings like repeat days sound, or....
+        </p>
+        <div class="tag-row">
+          <span class="tag">Mobile</span>
+          <span class="tag">Redesing</span>
+          <span class="tag">Alarm</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card light-blue">
+      <div class="main-visual mv2"></div>
+      <div class="card-content">
+        <div class="cardimg cd2"></div>
+        <h3 class="project-title">Real Estates</h3>
+        <p class="project-desc">
+          Users find it difficult to search, compare, and evaluate properties due to cluttered....
+        </p>
+        <div class="tag-row">
+          <span class="tag">Mobile</span>
+          <span class="tag">Website</span>
+          <span class="tag">Estate</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- footer already has id="contact" -->
+  <footer id="contact" class="footer-section">
+    <div class="footer-content">
+      <h2 class="footer-title">Let's work together!</h2>
+      <p class="footer-subtitle">I’m a junior UI/UX designer looking for opportunities to grow and contribute. Let’s connect!</p>
+      
+      <div class="social-links">
+        <a href="mailto:yourname@email.com" class="social-icon" aria-label="Email">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+        <a href="https://linkedin.com/in/yourprofile" target="_blank" class="social-icon" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a href="tel:+123456789" class="social-icon" aria-label="Phone">
+          <i class="fa-solid fa-phone"></i>
+        </a>
+        <a href="https://facebook.com/yourprofile" target="_blank" class="social-icon" aria-label="Facebook">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
